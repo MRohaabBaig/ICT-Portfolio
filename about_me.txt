@@ -1,0 +1,5 @@
+My name is Muhammad Ruhaab Baig and I live in Karachi, Pakistan.
+I am a first-semester BS Computer Science student.
+I build projects in Python, including a Stock Portfolio Tracker and a Hangman Game.
+I also create automations and AI agents using n8n and Python.
+I want to grow into AI and automation engineering.
