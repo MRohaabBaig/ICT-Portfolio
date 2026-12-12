@@ -6,4 +6,4 @@ Program: BS (Computer Science)
 
 Semester: 1
 
-This repository was created for my AICT assignment.
+This repository is created for my ICT assignment.
